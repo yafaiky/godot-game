@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://cgl7hmuuyk07m"]
+
+[node name="MainMenu" type="Control" unique_id=1335319941]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
